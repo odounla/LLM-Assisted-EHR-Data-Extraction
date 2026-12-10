@@ -80,12 +80,14 @@ def build_prompt(
         f"## OUTPUT\n"
         f"First write your reasoning under the heading REASONING: the statements from the dialogue "
         f"you rely on (with turn numbers), and any candidate mentions you reject and why. "
-        f"Then write a valid JSON array of FHIR R4 {resource_type} resources under the heading "
-        f"JSON, with nothing after it. "
+        f"Then write a valid JSON array under the heading JSON, with nothing after it. "
+        f"Follow the format shown in the FHIR R4 SCHEMA section exactly: each element must have "
+        f'a "resource" key containing a valid FHIR R4 {resource_type} resource and a "confidence" '
+        f"key with a float between 0 and 1. "
     )
     
     user_message = "\n\n".join(sections) 
     return [
-        {"role": "system", "content": SYSTEM_MESSAGE},
+        {"role": "system", "content": SYSTEM_MESSAGE.strip()},
         {"role": "user", "content": user_message}]        
      
