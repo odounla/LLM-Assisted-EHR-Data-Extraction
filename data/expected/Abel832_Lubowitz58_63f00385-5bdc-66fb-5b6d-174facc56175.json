@@ -1,0 +1,18 @@
+{
+  "encounter_id": "Abel832_Lubowitz58_63f00385-5bdc-66fb-5b6d-174facc56175",
+  "expected": [
+    {
+      "display": "Prediabetes",
+      "snomed": "714628002",
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Anemia",
+      "snomed": "271737000",
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    }
+  ],
+  "must_not_include": ["fatigue", "tiredness", "rash", "diabetes", "infection"]
+}

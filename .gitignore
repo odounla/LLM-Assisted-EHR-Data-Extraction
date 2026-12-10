@@ -1,5 +1,6 @@
 # Data — too large for GitHub
-data/
+data/*
+!data/expected/
 
 # Python
 __pycache__/
