@@ -3,13 +3,13 @@
   "expected": [
     {
       "display": "Prediabetes",
-      "snomed": "714628002",
+      "snomed": ["714628002"],
       "clinicalStatus": "active",
       "verificationStatus": "confirmed"
     },
     {
       "display": "Anemia",
-      "snomed": "271737000",
+      "snomed": ["271737000"],
       "clinicalStatus": "active",
       "verificationStatus": "confirmed"
     }

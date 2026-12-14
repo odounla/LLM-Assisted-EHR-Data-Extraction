@@ -1,0 +1,45 @@
+{
+  "encounter_id": "Lou594_Keeling57_ebb64509-a83e-72ef-6d8f-f32a6c824d4a",
+  "expected": [
+    {
+      "display": "Hypoglycemia",
+      "snomed": ["302866003"],
+      "clinicalStatus": "active",
+      "verificationStatus": "provisional"
+    },
+    {
+      "display": "Anemia",
+      "snomed": ["271737000"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Chronic kidney disease",
+      "snomed": ["431856006", "433144002", "431857002"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Major depressive disorder",
+      "snomed": ["370143000"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Proteinuria",
+      "snomed": ["29738008"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    }
+  ],
+  "must_not_include": [
+    "fatigue",
+    "swelling",
+    "puffy ankles",
+    "dizziness",
+    "hypertension",
+    "diabetes",
+    "shakiness",
+    "kidney transplant"
+  ]
+}
