@@ -1,0 +1,39 @@
+{
+  "encounter_id": "Brendan864_Greenholt190_f629e041-af8a-e343-e9e8-5ee3238754af",
+  "expected": [
+    {
+      "display": "Viral sinusitis",
+      "snomed": ["444814009"],
+      "clinicalStatus": "resolved",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Prediabetes",
+      "snomed": ["714628002"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Essential hypertension",
+      "snomed": ["59621000"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Orthostatic hypotension",
+      "snomed": ["28651003"],
+      "clinicalStatus": "active",
+      "verificationStatus": "provisional"
+    }
+  ],
+  "must_not_include": [
+    "hypoglycemia",
+    "opioid dependence",
+    "anemia",
+    "diabetes",
+    "back pain",
+    "neck pain",
+    "dizziness",
+    "headaches"
+  ]
+}
