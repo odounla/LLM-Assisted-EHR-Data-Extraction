@@ -1,0 +1,50 @@
+{
+  "encounter_id": "Jeremiah751_Osinski784_525e6443-51c4-1a1c-0114-390480ae2e8e",
+  "expected": [
+    {
+      "display": "Rheumatoid arthritis",
+      "snomed": ["69896004"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Atrial fibrillation",
+      "snomed": ["49436004"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Chronic kidney disease",
+      "snomed": ["431855005", "127013003"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Ischemic heart disease",
+      "snomed": ["414545008"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Essential hypertension",
+      "snomed": ["59621000"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Diabetes mellitus",
+      "snomed": ["73211009"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    }
+  ],
+  "must_not_include": [
+    "stroke",
+    "myocardial infarction",
+    "anxiety",
+    "obesity",
+    "chest pain",
+    "palpitations",
+    "joint pain"
+  ]
+}
