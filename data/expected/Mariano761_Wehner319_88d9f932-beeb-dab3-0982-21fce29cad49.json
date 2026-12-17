@@ -1,0 +1,37 @@
+{
+  "encounter_id": "Mariano761_Wehner319_88d9f932-beeb-dab3-0982-21fce29cad49",
+  "expected": [
+    {
+      "display": "Prediabetes",
+      "snomed": ["714628002"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Metabolic syndrome X",
+      "snomed": ["237602007"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Essential hypertension",
+      "snomed": ["59621000"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    },
+    {
+      "display": "Stroke",
+      "snomed": ["230690007"],
+      "clinicalStatus": "active",
+      "verificationStatus": "confirmed"
+    }
+  ],
+  "must_not_include": [
+    "hypoglycemia",
+    "pain",
+    "opioid dependence",
+    "diabetes",
+    "social isolation",
+    "anemia"
+  ]
+}
