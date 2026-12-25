@@ -52,6 +52,37 @@ def generate_one(encounter_id: str, model: str) -> str:
     return raw
 
 
+def parse_output(raw: str) -> dict:
+    lines = raw.splitlines()
+
+    # 1. find the index of the JSON heading line
+    heading_index = None  
+    for index, line in enumerate(lines):
+        if line.strip("# ") == "JSON":
+            heading_index = index
+            break
+    if heading_index is None:
+        return {"ok": False, "error": "no JSON heading"}
+    json_text = "\n".join(lines[heading_index + 1:])
+    json_text = json_text.replace("```json", "").replace("```", "").strip()
+    try:
+        parsed = json.loads(json_text)
+    except json.JSONDecodeError:
+        return {"ok": False, "error": "invalid JSON"}
+
+    if not isinstance(parsed, list):
+        return {"ok": False, "error": "wrong shape"}
+
+    for item in parsed:
+        if not isinstance(item, dict) or "resource" not in item or "confidence" not in item:
+            return {"ok": False, "error": "wrong shape"}
+        
+    return {"ok": True, "data": parsed}
+   
+
+
 if __name__ == "__main__":
-    raw = generate_one("Abel832_Lubowitz58_63f00385-5bdc-66fb-5b6d-174facc56175", "llama3.2:3b")
-    print(raw)
+    raw = Path("data/generations/llama3.2-3b/audio_only/Abel832_Lubowitz58_63f00385-5bdc-66fb-5b6d-174facc56175.txt").read_text(encoding="utf-8")
+    result = parse_output(raw)
+    print(result["ok"])
+    print(len(result.get("data", [])))
